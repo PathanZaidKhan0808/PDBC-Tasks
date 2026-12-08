@@ -2,10 +2,10 @@ from mysql import connector
 
 # Connecting Python with MySQL Server
 conn = connector.connect(
-    user = 'root',
-    password = 'root',
-    host = 'localhost',
-    port = 3306
+    user = '****',
+    password = '****',
+    host = '*********',
+    port = ****
 )
 
 # Creating a database using Python
@@ -20,10 +20,10 @@ conn.close()
 
 # Connecting Python to the product_db database
 db = connector.connect(
-    user = 'root',
-    password = 'root',
-    host = 'localhost',
-    port = 3306,
+    user = '****',
+    password = '****',
+    host = '*********',
+    port = ****,
     database = 'product_db'
 )
 
@@ -176,7 +176,7 @@ for data in cursor:
         lowest_revenue = revenue
         lowest_product = data['Product_Name']
 print(f"Lowest Revenue Product : {lowest_product}")
-print(f"Lowest Salary : {lowest_revenue}")
+print(f"Lowest Revenue : {lowest_revenue}")
 
 # 7. Calculate total quantity sold across all products
 cursor.execute('select * from Products')
